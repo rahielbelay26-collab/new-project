@@ -1,0 +1,62 @@
+body{
+   background-size: cover;
+   background-image: url("background.png");
+   background-position: center;
+   background-repeat: no-repeat;
+ 
+}
+h1{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: underline;
+    text-transform: uppercase;
+    color: blueviolet;
+    
+}
+p{
+    line-height: 3;
+
+}
+.box{
+    width: 200;
+    height: 200;
+    margin: 20;
+    padding: 30px;
+    outline: dashed;
+    
+    background-color: aqua;
+}
+.card {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    animation: move 3s infinite alternate;
+}
+
+@keyframes move {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(200px);
+    }
+}
+img{
+    width: 150px;
+    height: 150px;
+}
+#container{
+    display: gird;
+    grid-template-columns: auto auto auto;
+    grid-template-rows: 300px 100px;
+
+}
+#left{background-color: aqua;}
+#right{background-color: blueviolet;}
+#center{background-color: lightcyan;}
+#right1{background-color: lightblue;}
+
+
